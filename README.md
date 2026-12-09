@@ -15,3 +15,7 @@ SparkFun Pro Micro.
 ## Write-Up
 
 Photos, video and the full story are on [woz.lol](https://woz.lol/game-controller/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
